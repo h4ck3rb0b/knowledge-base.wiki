@@ -8,3 +8,6 @@ CTF Challenge Types:
 3. [Web](https://github.com/h4ck3rb0b/knowledge-base/wiki/Web)
 4. Crypto
 5. PWN
+
+Other random stuff that we don't know how to file:
+- Coding Tricks
