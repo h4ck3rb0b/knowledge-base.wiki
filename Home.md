@@ -5,6 +5,6 @@ This wiki is our CTF playbook. It contains useful resources and strategies for C
 CTF Challenge Types:
 1. Misc/Coding
 2. Forensics
-3. Web
+3. [Web](https://github.com/h4ck3rb0b/knowledge-base/wiki/Web)
 4. Crypto
 5. PWN
