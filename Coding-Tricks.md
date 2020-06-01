@@ -1,4 +1,4 @@
-## Parallelizing Brute Force Search
+# Parallelizing Brute Force Search
 
 [source](https://github.com/h4ck3rb0b/m0lecon-2020/blob/master/m0lecon%2B/c.py)
 ```python
@@ -8,9 +8,9 @@ def f(prefix, i):
     """
     prefix: str
     i: int
-    
+
     new gues: prefix + chr(i)
-    returns bool 
+    returns bool
     """
     return True
 
@@ -25,3 +25,28 @@ with Pool() as p:
                 break
     print(f"Password = {prefix}")
 ```
+
+# Pwntools
+
+Pwntools is a very useful library for CTFs.
+
+## Installation
+`pip install pwntools`
+
+## Common functions
+`from pwn import *`
+
+- `context.binary = './a'` sets the context of the script to the `./a` binary
+- `remote('ip', port)` connect to the remote binary
+- `process('./bin')` connect to the local binary
+
+From the connection, can do these things
+- `.sendline`
+- `.recvline`
+- `.recvuntil` to receive until a certain string is seen
+- `.interactive` jump to interactive mode, as if you are in `nc`
+
+Pwn specific ones:
+- `shellcraft` assembly code library to do things. e.g. `shellcraft.cat`,
+  `shellcraft.sh`
+- `asm` and `disasm` to assemble and disassemble things
