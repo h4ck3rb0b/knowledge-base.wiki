@@ -37,9 +37,9 @@ No efficient algorithm is known in general. This is the basis of the difficulty
 of Diffie-Hellman.
 
 Some efficient algorithms that are better than brute-force:
-- [https://en.wikipedia.org/wiki/Baby-step_giant-step](Baby-step giant-step)
-- [https://en.wikipedia.org/wiki/Pollard%27s_rho_algorithm_for_logarithms](Pollard rho)
-- [https://en.wikipedia.org/wiki/Pohlig%E2%80%93Hellman_algorithm](Pollig-Hellman),
+- [Baby-step giant-step](https://en.wikipedia.org/wiki/Baby-step_giant-step)
+- [Pollard rho](https://en.wikipedia.org/wiki/Pollard%27s_rho_algorithm_for_logarithms)
+- [Pollig-Hellman](https://en.wikipedia.org/wiki/Pohlig%E2%80%93Hellman_algorithm),
   useful if n is a prime power
 
 # AES
@@ -52,14 +52,14 @@ operate on a plaintext of arbitrary length, it needs to
 - split the plaintext into blocks of 16 bytes
 
 Typically, the padding function used is
-[https://en.wikipedia.org/wiki/Padding_(cryptography)#PKCS%235_and_PKCS%237](PKCS-7).
+[PKCS-7](https://en.wikipedia.org/wiki/Padding_(cryptography)#PKCS%235_and_PKCS%237).
 
 The way AES operates on its bytes depend on the operation mode.
 
 ## ECB
 Just encrypt separate blocks normally.
 
-![https://upload.wikimedia.org/wikipedia/commons/e/e6/ECB_decryption.svg](ECB)
+![ECB](https://upload.wikimedia.org/wikipedia/commons/e/e6/ECB_decryption.svg)
 
 ### Attacks
 If the string to be encrypted is (controlled || unknown_string) where || is the
@@ -73,8 +73,8 @@ Before encrypting a certain block, xor it with the previous ciphertext.
 
 Requires an initial value.
 
-![https://upload.wikimedia.org/wikipedia/commons/8/80/CBC_encryption.svg](CBC encryption)
-![https://upload.wikimedia.org/wikipedia/commons/2/2a/CBC_decryption.svg](CBC decryption)
+![CBC encryption](https://upload.wikimedia.org/wikipedia/commons/8/80/CBC_encryption.svg)
+![CBC decryption](https://upload.wikimedia.org/wikipedia/commons/2/2a/CBC_decryption.svg)
 
 ### Attacks
 Padding oracle. See the relevant article.
@@ -84,8 +84,8 @@ Encrypt (nonce || counter), then xor with plaintext.
 
 Requires a nonce (initial value) and a counter function (usually just increment).
 
-![https://upload.wikimedia.org/wikipedia/commons/4/4d/CTR_encryption_2.svg](CTR encryption)
-![https://upload.wikimedia.org/wikipedia/commons/3/3c/CTR_decryption_2.svg](CTR decryption)
+![CTR encryption](https://upload.wikimedia.org/wikipedia/commons/4/4d/CTR_encryption_2.svg)
+![CTR decryption](https://upload.wikimedia.org/wikipedia/commons/3/3c/CTR_decryption_2.svg)
 
 ### Attacks
 If the nonce and counter is fixed, this encryption degenerates to just xor with
@@ -99,7 +99,7 @@ cryptography. It attacks AES-CBC with PKCS-7 padding.
 This is achievable if there is a way to differentiate those with bad padding and
 those that are not.
 
-[https://robertheaton.com/2013/07/29/padding-oracle-attack/](This article) gives
+[This article](https://robertheaton.com/2013/07/29/padding-oracle-attack/) gives
 a good overview of the attack.
 
 Implementation hints from Cryptopals:
