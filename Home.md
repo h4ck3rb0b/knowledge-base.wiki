@@ -10,4 +10,4 @@ CTF Challenge Types:
 5. [PWN/Reverse Engineering](https://github.com/h4ck3rb0b/knowledge-base/wiki/Reverse-Engineering)
 
 Other random stuff that we don't know how to file:
-- Coding Tricks
+- [Coding Tricks](https://github.com/h4ck3rb0b/knowledge-base/wiki/Coding-Tricks)
