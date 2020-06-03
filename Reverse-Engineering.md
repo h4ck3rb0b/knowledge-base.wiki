@@ -99,3 +99,9 @@ When leaving a function, two things will be called:
 - `ret`: pop `ip` (instruction pointer), then jump to it
 
 If this `ip` is written (e.g. by buffer overflow), we can jump to anywhere
+
+# Android
+
+`apk` files are basically just zip files. Use `unzip`, and then convert the `*.dex` files using https://github.com/pxb1988/dex2jar.
+
+https://java-decompiler.github.io/ is a decent Java bytecode decompiler
