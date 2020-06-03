@@ -104,4 +104,6 @@ If this `ip` is written (e.g. by buffer overflow), we can jump to anywhere
 
 `apk` files are basically just zip files. Use `unzip`, and then convert the `*.dex` files using https://github.com/pxb1988/dex2jar.
 
-https://java-decompiler.github.io/ is a decent Java bytecode decompiler
+https://java-decompiler.github.io/ is a decent Java bytecode decompiler.
+
+If there's any native code, you can use Ghidra to decompile
