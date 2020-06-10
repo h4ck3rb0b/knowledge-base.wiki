@@ -107,3 +107,47 @@ If this `ip` is written (e.g. by buffer overflow), we can jump to anywhere
 https://java-decompiler.github.io/ is a decent Java bytecode decompiler.
 
 If there's any native code, you can use Ghidra to decompile
+
+# System calls (syscalls)
+
+Syscalls is a way to request the kernel to do stuff.
+
+In assembly you can do this via `int 0x80` (`CD 80`) or `syscall` (`0F 05`).
+
+The list of syscalls for x86 can be found [here](https://www.informatik.htw-dresden.de/~beck/ASM/syscall_list.html).
+Basically, put the number into the `eax` register and the arguments into
+`ebx`, `ecx`, `edx`, `esx`, `edi` (see the table headers). Some useful ones:
+- 3 for read
+- 4 for write
+- 5 for open
+- 11 for execve (execute program)
+
+# Format string attacks
+
+When you can control a string to be `printf`, you can try supplying format
+strings. You can check out the spec
+[here](https://en.wikipedia.org/wiki/Printf_format_string#Format_placeholder_specification).
+
+For example:
+- `%x` prints the value in hexadecimal
+- `%s` prints the (null-terminated) string value of the pointer (might segfault)
+- `%n` writes the number of characters before the format string, as an integer,
+  to the pointer specified (this is the only format string that can write
+  instead of read)
+
+You can also control where the parameter is to be by using `n$`, e.g. `%3$n` for
+the 3rd parameter. In reality this means the 3rd location after the string in
+the stack.
+
+# mprotect
+
+Mprotect is a syscall as well as a libc function to change stack permissions.
+This is useful to make a certain part of the binary writable and executable.
+
+It takes 3 args: the address, the length, and the new protection scheme.
+
+The address needs to be aligned with the start of a page boundary. You can check
+the pages of a process by opening `/proc/(pid)/maps`, or in gdb, you can run
+`i proc m` (short for `info process mappings`).
+
+The protection scheme is in Linux chmod format. i.e. pass in 7 for `rwx`.
