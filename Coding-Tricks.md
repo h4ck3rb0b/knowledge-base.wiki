@@ -58,7 +58,7 @@ Pwn specific ones:
 
 # OCRing images in a directory
 
-```
+```python
 import os
 import pytesseract
 from PIL import Image
