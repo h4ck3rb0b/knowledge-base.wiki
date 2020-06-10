@@ -50,3 +50,25 @@ Pwn specific ones:
 - `shellcraft` assembly code library to do things. e.g. `shellcraft.cat`,
   `shellcraft.sh`
 - `asm` and `disasm` to assemble and disassemble things
+
+# Reversing a hex dump
+```
+<flag xxd -p -c1 | tac | xxd -p -r > reverse 
+```
+
+# OCRing images in a directory
+
+```
+import os
+import pytesseract
+from PIL import Image
+chunks = os.listdir()
+output = []
+for i in chunks:
+    text = pytesseract.image_to_string(Image.open(i),config = '--psm 10 --oem 3 -c tessedit_char_whitelist=0123456789' , lang = 'eng')
+    obj = {'iname':i,'number':int(text)}
+    output.append(obj)
+
+
+
+```
