@@ -1,4 +1,4 @@
-A good list: https://0xrick.github.io/lists/stego/
+A good list: https://web.archive.org/web/20200613041321/https://0xrick.github.io/lists/stego/
 
 # Text
 
@@ -27,3 +27,7 @@ https://github.com/lukechampine/jsteg
 
 ## zsteg
 `zteg -a something.bmp`
+
+# Esoteric language
+## Piet
+https://www.bertnase.de/npiet/npiet-execute.php
