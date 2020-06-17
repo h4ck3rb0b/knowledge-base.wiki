@@ -106,16 +106,16 @@ Implementation hints from Cryptopals:
 > The fundamental insight behind this attack is that the byte 01h is valid
 > padding, and occur in 1/256 trials of "randomized" plaintexts produced by
 > decrypting a tampered ciphertext.
-> 
+>
 > 02h in isolation is not valid padding.
-> 
+>
 > 02h 02h is valid padding, but is much less likely to occur randomly than 01h.
-> 
+>
 > 03h 03h 03h is even less likely.
-> 
+>
 > So you can assume that if you corrupt a decryption AND it had valid padding,
 > you know what that padding byte is.
-> 
+>
 > It is easy to get tripped up on the fact that CBC plaintexts are "padded".
 > Padding oracles have nothing to do with the actual padding on a CBC
 > plaintext. It's an attack that targets a specific bit of code that handles
@@ -147,3 +147,6 @@ because it contains a lot of functions:
 - Legendre, Jacobi symbols
 - Rational numbers manipulation
 - Complex numbers manipulation
+
+# LC4
+https://eprint.iacr.org/2017/339.pdf

@@ -3,6 +3,8 @@ A good list: https://0xrick.github.io/lists/stego/
 # Text
 
 ## Homoglyph
+https://holloway.nz/steg/
+https://www.irongeek.com/i.php?page=security/unicode-steganography-homoglyph-encoder
 
 ## Snow (Whitespaces)
 `stegsnow`
