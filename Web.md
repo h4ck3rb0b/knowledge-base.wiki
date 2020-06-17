@@ -58,3 +58,6 @@ https://example.com/?module=/etc/passwd
 ```
 
 PHP: `php://filter/convert.base64-encode/resource=index`
+
+# JWT
+Make your own JSON Web Key: https://mkjwk.org/
