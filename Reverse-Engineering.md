@@ -108,6 +108,10 @@ https://java-decompiler.github.io/ is a decent Java bytecode decompiler.
 
 If there's any native code, you can use Ghidra to decompile
 
+`apktool` do automatically deserialize binary xml files: https://ibotpeaches.github.io/Apktool/
+
+`apktool d asd.apk`
+
 # System calls (syscalls)
 
 Syscalls is a way to request the kernel to do stuff.
