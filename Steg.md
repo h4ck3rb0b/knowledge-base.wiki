@@ -1,5 +1,7 @@
 A good list: https://web.archive.org/web/20200613041321/https://0xrick.github.io/lists/stego/
 
+Another good list: https://github.com/JohnHammond/ctf-katana#Steganography
+
 # Text
 
 ## Homoglyph
