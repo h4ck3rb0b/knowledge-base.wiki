@@ -5,7 +5,7 @@ Good Lists
 # Text
 
 ## Homoglyph
-https://holloway.nz/steg/
+[Twitter Secret Messages] (https://holloway.nz/steg/)
 https://www.irongeek.com/i.php?page=security/unicode-steganography-homoglyph-encoder
 
 ## Snow (Whitespaces)
@@ -19,12 +19,14 @@ Steg: https://github.com/pavanchhatpar/wav-steg-py
 ## DTMF decoder
 http://dialabc.com/sound/detect/index.html
 
-# Picture
-| Tool | JPEG | PNG | BMP |
-| ------------- | ------------- | ------------- | ------------- |
-| [jsteg](https://github.com/lukechampine/jsteg)    | :heavy_check_mark: |                    |                    |
-| [Steghide](https://github.com/lukechampine/jsteg) | :heavy_check_mark: |                    |                    |
-| [Zsteg](https://github.com/zed-0xff/zsteg)        | :heavy_check_mark: |                    | :heavy_check_mark: |
+# Images
+| Tool | JPEG | PNG | BMP | Others |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| [jsteg][jsteg]    | :heavy_check_mark: |                    |                    | |
+| [Steghide][steghide] | :heavy_check_mark: |                    | :heavy_check_mark: | AU, WAV|
+| [zsteg][zsteg]        |                    |                    | :heavy_check_mark: | |
+| [Stegsolve][Stegsolve.jar]        | :heavy_check_mark: |                    | :heavy_check_mark: | |
+
 
 ## JPEG
 https://github.com/lukechampine/jsteg
@@ -38,3 +40,8 @@ https://github.com/lukechampine/jsteg
 # Esoteric language
 ## Piet
 https://www.bertnase.de/npiet/npiet-execute.php
+
+[jsteg]: https://github.com/lukechampine/jsteg
+[steghide]: http://steghide.sourceforge.net/documentation/manpage.php
+[zsteg]: https://github.com/zed-0xff/zsteg
+[Stegsolve.jar]: http://www.caesum.com/handbook/Stegsolve.jar
