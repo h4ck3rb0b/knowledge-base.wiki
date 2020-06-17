@@ -10,7 +10,7 @@ Useful Tools
 
 # XXE Injection
 
-Resources: 
+Resources:
 - https://portswigger.net/web-security/xxe
 - https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/xxe.md
 - https://github.com/ONsec-Lab/scripts/blob/master/xxe-ftp-server.rb : xxe-ftp-server
@@ -26,7 +26,7 @@ Examples:
 
 # SQL Injection
 
-Resources: 
+Resources:
 - https://portswigger.net/web-security/sql-injection
 - [sqlmap](http://sqlmap.org)
 
@@ -56,3 +56,5 @@ For a wordlist, one can use `directory-list-2.3-medium.txt` in our library.
 ```
 https://example.com/?module=/etc/passwd
 ```
+
+PHP: `php://filter/convert.base64-encode/resource=index`
