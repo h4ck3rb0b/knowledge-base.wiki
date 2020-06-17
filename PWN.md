@@ -1,7 +1,7 @@
 https://gtfobins.github.io/
 > GTFOBins is a curated list of Unix binaries that can be exploited by an attacker to bypass local security restrictions.
 
-> The project collects legitimate functions of Unix binaries that can be abused to get the f**k break out restricted shells, escalate or maintain elevated privileges, transfer files, spawn bind and reverse shells, and facilitate the other post-exploitation tasks.
+> The project collects legitimate functions of Unix binaries that can be abused to get the fuck break out restricted shells, escalate or maintain elevated privileges, transfer files, spawn bind and reverse shells, and facilitate the other post-exploitation tasks.
 
 # Format string attacks
 
@@ -19,3 +19,6 @@ For example:
 You can also control where the parameter is to be by using `n$`, e.g. `%3$n` for
 the 3rd parameter. In reality this means the 3rd location after the string in
 the stack.
+
+# How to see SSH password typed by someone logging in
+`ps aux | grep ssh | grep net | awk {' print $2'} | xargs -L1 strace -e write -p`

@@ -4,7 +4,8 @@ A good list: https://0xrick.github.io/lists/stego/
 
 ## Homoglyph
 
-##
+## Snow (Whitespaces)
+`stegsnow`
 
 # Sound
 Audacity to look at spectogram, etc.
