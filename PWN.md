@@ -27,3 +27,6 @@ the stack.
 Create payload for `execve('/bin/sh', NULL, NULL);`
 
 `gem install one_gadget`
+
+# Java RMI registry
+https://github.com/frohoff/ysoserial
