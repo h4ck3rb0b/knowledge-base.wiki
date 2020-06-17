@@ -25,7 +25,7 @@ http://dialabc.com/sound/detect/index.html
 | [jsteg][jsteg]             | :heavy_check_mark: |                    |                    |         |   |
 | [Steghide][steghide]       | :heavy_check_mark: |                    | :heavy_check_mark: | AU, WAV | Optional |
 | [zsteg][zsteg]             |                    | :heavy_check_mark: | :heavy_check_mark: |         |   |
-| [Stegsolve][Stegsolve.jar] | :heavy_check_mark: |                    | :heavy_check_mark: |         |   |
+| [Stegsolve][Stegsolve.jar] | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |         |   |
 
 
 ## JPEG
