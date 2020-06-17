@@ -1,1 +1,26 @@
-keep
+A good list: https://0xrick.github.io/lists/stego/
+
+# Text
+
+## Homoglyph
+
+##
+
+# Sound
+Audacity to look at spectogram, etc.
+
+Steg: https://github.com/pavanchhatpar/wav-steg-py
+
+## DTMF decoder
+http://dialabc.com/sound/detect/index.html
+
+# Picture
+
+## JPEG
+https://github.com/lukechampine/jsteg
+
+## Steghide
+`steghide --extract -sf doh.jpg`
+
+## zsteg
+`zteg -a something.bmp`
