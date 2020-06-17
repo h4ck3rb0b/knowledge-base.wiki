@@ -5,8 +5,8 @@ Good Lists
 # Text
 
 ## Homoglyph
-[Twitter Secret Messages] (https://holloway.nz/steg/)
-https://www.irongeek.com/i.php?page=security/unicode-steganography-homoglyph-encoder
+* [Twitter Secret Messages](https://holloway.nz/steg/) - [Code](https://github.com/holloway/steg-of-the-dump)
+* https://www.irongeek.com/i.php?page=security/unicode-steganography-homoglyph-encoder
 
 ## Snow (Whitespaces)
 `stegsnow`
@@ -20,12 +20,12 @@ Steg: https://github.com/pavanchhatpar/wav-steg-py
 http://dialabc.com/sound/detect/index.html
 
 # Images
-| Tool | JPEG | PNG | BMP | Others |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| [jsteg][jsteg]    | :heavy_check_mark: |                    |                    | |
-| [Steghide][steghide] | :heavy_check_mark: |                    | :heavy_check_mark: | AU, WAV|
-| [zsteg][zsteg]        |                    |                    | :heavy_check_mark: | |
-| [Stegsolve][Stegsolve.jar]        | :heavy_check_mark: |                    | :heavy_check_mark: | |
+| Tool | JPEG | PNG | BMP | Others | Password? |
+| -------------------------- | ------------------ | ------------------ | ------------------ | ------- | - |
+| [jsteg][jsteg]             | :heavy_check_mark: |                    |                    |         |   |
+| [Steghide][steghide]       | :heavy_check_mark: |                    | :heavy_check_mark: | AU, WAV | Optional |
+| [zsteg][zsteg]             |                    | :heavy_check_mark: | :heavy_check_mark: |         |   |
+| [Stegsolve][Stegsolve.jar] | :heavy_check_mark: |                    | :heavy_check_mark: |         |   |
 
 
 ## JPEG
