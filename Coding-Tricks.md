@@ -65,10 +65,40 @@ from PIL import Image
 chunks = os.listdir()
 output = []
 for i in chunks:
-    text = pytesseract.image_to_string(Image.open(i),config = '--psm 10 --oem 3 -c tessedit_char_whitelist=0123456789' , lang = 'eng')
-    obj = {'iname':i,'number':int(text)}
+    text = pytesseract.image_to_string(Image.open(i), config = '--psm 10 --oem 3 -c tessedit_char_whitelist=0123456789', lang = 'eng')
+    obj = {'iname':i, 'number':int(text)}
     output.append(obj)
+```
 
+# Crypto helpers
+```python
+def array_xor(v, w):
+    return [a ^ b for a, b in zip(v, w)]
 
+def int_to_str(n):
+    s = ''
+    while n > 0:
+        s = chr(n % 256) + s
+        n //= 256
+    return s
 
+def str_to_int(s):
+    n = 0
+    for c in s:
+        n *= 256
+        n += ord(c)
+    return n
+```
+
+# Image and array conversions
+```python
+from PIL import Image
+import numpy as np
+
+def image_to_array(filename):
+    with Image.open(filename) as img:
+        return (np.array(img), img.mode)
+
+def array_to_image(arr, mode='rgb'):
+    return Image.fromarray(arr, mode=mode)
 ```
