@@ -1,3 +1,30 @@
+# Pwntools
+
+Pwntools is a very useful library for CTFs.
+
+## Installation
+`pip install pwntools`
+
+## Common functions
+`from pwn import *`
+
+- `context.binary = './a'` sets the context of the script to the `./a` binary
+- `remote('ip', port)` connect to the remote binary
+- `process('./bin')` connect to the local binary
+
+From the connection, can do these things
+- `.sendline`
+- `.recvline`
+- `.recvuntil` to receive until a certain string is seen
+- `.interactive` jump to interactive mode, as if you are in `nc`
+
+Pwn specific ones:
+- `shellcraft` assembly code library to do things. e.g. `shellcraft.cat`,
+  `shellcraft.sh`
+- `asm` and `disasm` to assemble and disassemble things
+- `p32` to pack 32-bit number to bytes respecting endianness (also `p8`, `p16`, `p64`)
+- `u32` to unpack
+
 # Parallelizing Brute Force Search
 
 [source](https://github.com/h4ck3rb0b/m0lecon-2020/blob/master/m0lecon%2B/c.py)
@@ -25,31 +52,6 @@ with Pool() as p:
                 break
     print(f"Password = {prefix}")
 ```
-
-# Pwntools
-
-Pwntools is a very useful library for CTFs.
-
-## Installation
-`pip install pwntools`
-
-## Common functions
-`from pwn import *`
-
-- `context.binary = './a'` sets the context of the script to the `./a` binary
-- `remote('ip', port)` connect to the remote binary
-- `process('./bin')` connect to the local binary
-
-From the connection, can do these things
-- `.sendline`
-- `.recvline`
-- `.recvuntil` to receive until a certain string is seen
-- `.interactive` jump to interactive mode, as if you are in `nc`
-
-Pwn specific ones:
-- `shellcraft` assembly code library to do things. e.g. `shellcraft.cat`,
-  `shellcraft.sh`
-- `asm` and `disasm` to assemble and disassemble things
 
 # Reversing a hex dump
 ```
@@ -101,4 +103,15 @@ def image_to_array(filename):
 
 def array_to_image(arr, mode='rgb'):
     return Image.fromarray(arr, mode=mode)
+```
+
+# HTTP server that prints request info
+```python
+from http.server import HTTPServer, SimpleHTTPRequestHandler
+class Handler(SimpleHTTPRequestHandler):
+    def do_GET(self):
+        print(self.client_address)
+        print(self.headers)
+        super().do_GET()
+HTTPServer(("", 8000), Handler).serve_forever()
 ```
